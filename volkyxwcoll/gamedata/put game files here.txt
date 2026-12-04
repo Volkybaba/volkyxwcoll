@@ -1,0 +1,22 @@
+Put your X-Wing Collector's Series game files HERE
+====================================================
+
+Put your own X-Wing Collector's Series data (XvT engine) in this folder:
+- 1998 Collector's Series (X-Wing side)
+
+The following must be DIRECTLY inside this folder:
+  strings.txt, fronttxt.txt, and the other .txt files
+  TRAIN/      (32 .TIE training/scenario files)
+  XWINGCD/    (XWING95.EXE + MUSIC + TALK + 'X-Wing DATA')
+  frontres/
+  MUSIC/      (OGG Vorbis, STEREO 44100 Hz, TrackNN.ogg)
+
+The launcher points the engine at this folder (--game-data) and
+sets up the pilot and the combat/melee/tournament/battle/campaign
+lists on first run. FRONTTXT.TXT is never touched. Game data is NOT
+included in this port - you must supply your own legally owned copy.
+This file is only a placeholder; you may delete it.
+
+Note: the full Tours I-V as .TIE missions are NOT in this data set.
+The DOS X-Wing tours (.XWI/.BRF) are played by the separate
+VolkyXWCD port (OpenXW).
